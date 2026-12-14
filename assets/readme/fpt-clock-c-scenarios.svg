@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Helvetica,Arial,sans-serif">
+<rect width="820" height="400" fill="#ffffff"/>
+<text x="90" y="30" font-size="18" font-weight="700" fill="#1b1f24">FPT forward fair value by scenario (Clock C)</text>
+<text x="90" y="52" font-size="12.5" fill="#57606a">VND per share · value date 31 Dec 2026E · information cutoff 23 Nov 2026 · analyst scenarios, not a price interval</text>
+<line x1="90" x2="780" y1="340.0" y2="340.0" stroke="#e6e8eb"/>
+<text x="80" y="344.0" font-size="12" text-anchor="end" fill="#57606a">0k</text>
+<line x1="90" x2="780" y1="296.7" y2="296.7" stroke="#e6e8eb"/>
+<text x="80" y="300.7" font-size="12" text-anchor="end" fill="#57606a">20k</text>
+<line x1="90" x2="780" y1="253.3" y2="253.3" stroke="#e6e8eb"/>
+<text x="80" y="257.3" font-size="12" text-anchor="end" fill="#57606a">40k</text>
+<line x1="90" x2="780" y1="210.0" y2="210.0" stroke="#e6e8eb"/>
+<text x="80" y="214.0" font-size="12" text-anchor="end" fill="#57606a">60k</text>
+<line x1="90" x2="780" y1="166.7" y2="166.7" stroke="#e6e8eb"/>
+<text x="80" y="170.7" font-size="12" text-anchor="end" fill="#57606a">80k</text>
+<line x1="90" x2="780" y1="123.3" y2="123.3" stroke="#e6e8eb"/>
+<text x="80" y="127.3" font-size="12" text-anchor="end" fill="#57606a">100k</text>
+<line x1="90" x2="780" y1="80.0" y2="80.0" stroke="#e6e8eb"/>
+<text x="80" y="84.0" font-size="12" text-anchor="end" fill="#57606a">120k</text>
+<rect x="130.0" y="252.6" width="150" height="87.4" fill="#c0392b"/>
+<text x="205.0" y="244.6" font-size="15" font-weight="700" text-anchor="middle" fill="#c0392b">40,319</text>
+<text x="205.0" y="362" font-size="14" text-anchor="middle" fill="#1b1f24">Downside</text>
+<rect x="360.0" y="175.0" width="150" height="165.0" fill="#1f3a5f"/>
+<text x="435.0" y="167.0" font-size="15" font-weight="700" text-anchor="middle" fill="#1f3a5f">76,156</text>
+<text x="435.0" y="362" font-size="14" text-anchor="middle" fill="#1b1f24">Base</text>
+<rect x="590.0" y="101.7" width="150" height="238.3" fill="#4f7f35"/>
+<text x="665.0" y="93.7" font-size="15" font-weight="700" text-anchor="middle" fill="#4f7f35">109,965</text>
+<text x="665.0" y="362" font-size="14" text-anchor="middle" fill="#1b1f24">Upside</text>
+</svg>
