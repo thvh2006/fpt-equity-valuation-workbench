@@ -11,6 +11,8 @@ FPT (HOSE: FPT) research with linked three-statement forecasts, operating DCF, s
 | Terminal growth | 3.0% | 2.0% | 4.0% |
 | Financing under stated policy | Funded | Cash-floor shortfall | Funded |
 
+![FPT forward fair value by scenario, Clock C](assets/readme/fpt-clock-c-scenarios.svg)
+
 These analyst scenarios are not a statistical price interval. No same-cutoff market quote is verified, so no spot upside is presented. Base FY2026E CFO / parent PAT is26.3%, below the30% add-exposure gate. Terminal value is72.5% of base operating EV. WACC, terminal economics, associate multiples and the NCI proxy remain explicit judgement risks.
 
 ## Review the research
